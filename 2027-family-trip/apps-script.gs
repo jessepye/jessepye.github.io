@@ -1,5 +1,5 @@
 /**
- * Family trip survey: saves each submission as a row in this Google Sheet.
+ * 2027 family trip survey: saves each submission as a row in this Google Sheet.
  * Setup steps are in SETUP.md. Paste this whole file into Extensions > Apps Script.
  */
 const SHEET_NAME = 'Responses';
@@ -36,5 +36,5 @@ function doPost(e) {
 }
 
 function doGet() {
-  return ContentService.createTextOutput('Family trip survey is connected. 👍');
+  return ContentService.createTextOutput('2027 family trip survey is connected. 👍');
 }
