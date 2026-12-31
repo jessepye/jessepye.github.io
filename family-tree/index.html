@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Private page</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="gate.css?v=2">
+</head>
+<body>
+  <main class="gate" id="gate">
+    <form class="lock" id="lock" autocomplete="on">
+      <h1>Private page</h1>
+      <p class="sub">This page is encrypted. Enter the passphrase to read it.</p>
+      <label class="sr" for="pw">Passphrase</label>
+      <input id="pw" type="password" name="password" autocomplete="current-password"
+             autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Passphrase" required>
+      <label class="remember"><input type="checkbox" id="remember"> Remember on this device</label>
+      <button type="submit" id="go">Unlock</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+    <noscript><p class="sub">This page needs JavaScript to decrypt its contents.</p></noscript>
+  </main>
+  <div id="app"></div>
+<script src="gate.js?v=2"></script>
+</body>
+</html>

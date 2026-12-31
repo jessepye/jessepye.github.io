@@ -1,0 +1,4 @@
+# Plaintext sources never go into this public repo.
+# payload.json is the committed, encrypted copy and doubles as the backup:
+#   node build.js unpack "your passphrase"
+src/
